@@ -1,0 +1,20 @@
+{
+  "name": "nex_face",
+  "package": "nexface",
+  "version": "1.0.0",
+  "title": "مكتبة nex_face للغة APL",
+  "description": "مكتبة nex_face للغة APL. كلمات عربية للغة APL تلف حزمة nex_face.",
+  "entry": "nex_face_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nexface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nex_face"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nex_face"
+}
