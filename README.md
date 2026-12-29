@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة nex_face للغة APL
 
 مكتبة nex_face للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nex_face`.
